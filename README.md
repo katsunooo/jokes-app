@@ -1,16 +1,9 @@
 # jokesapp
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Приложение созданное в рамках изучения API. Ищем шутку по категории и выводим её.
+## Технологии
+Flutter, библиотека dio
+#
+Firebase для создания сайта
+https://miniappjoke.firebaseapp.com/
+# Представление
+<img width="270" height="539.5" alt="image" src="https://github.com/user-attachments/assets/2a442db4-7e40-4dc5-ba3e-6857b931f7e1" />
